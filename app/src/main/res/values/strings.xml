@@ -2,4 +2,5 @@
 <resources>
     <string name="app_name">أذكار ومواقيت الصلاة</string>
     <string name="first_screen">شاشة رئيسية تعرض مواقيت الصلاة لليوم الحالي مع عد تنازلي للصلاة القادمة، وأزرار للأذكار (صباح، مساء، نوم، استيقاظ)، وتصميم إسلامي أنيق</string>
+    <string name="next_prayer">الصلاة القادمة: %s الساعة %s</string>
 </resources>
