@@ -1,5 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="app_name">أذكار ومواقيت الصلاة</string>
-    <string name="first_screen">الشاشة الرئيسية تعرض مواقيت الصلاة لليوم الحالي مع عد تنازلي للصلاة القادمة، وأقسام للأذكار (صباح، مساء، نوم، استيقاظ، بعد الصلاة) مع عداد تفاعلي</string>
+    <string name="next_prayer">الصلاة القادمة بعد</string>
+    <string name="azkar_title">الأذكار</string>
+    <string name="tap_count">اضغط للتسبيح</string>
+    <string name="reset">تصفير</string>
+    <string name="footer">المواقيت تقريبية ويمكن ضبطها حسب مدينتك</string>
 </resources>
