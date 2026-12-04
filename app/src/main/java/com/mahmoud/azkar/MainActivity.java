@@ -6,7 +6,6 @@ import android.os.Bundle;
 import android.os.Handler;
 import android.view.Gravity;
 import android.view.View;
-import android.widget.Button;
 import android.widget.LinearLayout;
 import android.widget.TextView;
 
@@ -20,7 +19,6 @@ import java.util.Locale;
 public class MainActivity extends Activity {
 
     private static final String[] PRAYER_NAMES = {"الفجر", "الشروق", "الظهر", "العصر", "المغرب", "العشاء"};
-    // دقائق من منتصف الليل (تقريبية - قابلة للتعديل حسب مدينتك)
     private static final int[] PRAYER_MINUTES = {300, 372, 720, 990, 1140, 1260};
 
     private TextView tvDate, tvNextName, tvCountdown, tvDhikr, tvCounter;
@@ -149,7 +147,9 @@ public class MainActivity extends Activity {
         });
     }
 
-    private String[] sectionNames() { return new String[]{"أذكار المساء", "أذكار الصباح", "أذكار النوم", "أذكار الاستيقاظ"}; }
+    private String[] sectionNames() {
+        return new String[]{"أذكار المساء", "أذكار الصباح", "أذكار النوم", "أذكار الاستيقاظ"};
+    }
 
     private int targetOf(String[] s) { return 3; }
 
@@ -164,7 +164,7 @@ public class MainActivity extends Activity {
             t.setTextSize(12f);
             t.setPadding(18, 14, 18, 14);
             t.setTextColor(Color.parseColor(i == sectionIndex ? "#0E1A17" : "#9BB8AE"));
-            t.setBackgroundResource(i == sectionIndex ? 0xFFE8C87A.toInt() : 0xFF16261F.toInt());
+            t.setBackgroundResource(i == sectionIndex ? 0xFFE8C87A : 0xFF16261F);
             LinearLayout.LayoutParams lp = new LinearLayout.LayoutParams(0,
                     LinearLayout.LayoutParams.WRAP_CONTENT, 1f);
             lp.rightMargin = 8;
