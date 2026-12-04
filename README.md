@@ -4,6 +4,7 @@
 
 ## البناء
 الريبو فيه GitHub Actions جاهز: افتح Actions ← build ← Run workflow،
-وبعد ما يخلص نزّل الـ artifact `app-debug-apk`.
+وبعد ما يخلص نزّل الـ artifact `app-release-apk`.
 
-محليًا: `gradle assembleDebug` (محتاج JDK 17 و Android SDK).
+البناء release مع R8 و shrinkResources، متوقّع على التطبيقات البسيطة دي،
+عشان الـAPK يطلع صغير. محليًا: `gradle assembleRelease`.
